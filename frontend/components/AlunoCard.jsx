@@ -1,0 +1,8 @@
+export default function AlunoCard({ nome, curso }) {
+  return (
+    <div className="card">
+      <h3>{nome}</h3>
+      <p>{curso}</p>
+    </div>
+  );
+}
